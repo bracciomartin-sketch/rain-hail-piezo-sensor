@@ -1,0 +1,13 @@
+# LTspice / PSpice generated output
+*.raw
+*.log
+*.op.raw
+*.net
+*.plt
+
+# Python
+__pycache__/
+*.pyc
+
+# Office lock files
+~$*
